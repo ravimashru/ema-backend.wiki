@@ -1,3 +1,4 @@
 # Available API end-points
 
-Events
+### Entities:
+Event
